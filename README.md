@@ -21,7 +21,7 @@
 
 ### Technical Skills
 **Languages:** Python, JavaScript, C/C++, Java, Rust, SQL, HTML/CSS  
-**Tools & Frameworks:** Git, VS Code, Linux, Agile / Scrum  
+**Tools & Frameworks:** Git, VS Code, Linux
 **Interests:** Systems Programming, Web Development, Security, Optimization, Game Development
 
 ---
